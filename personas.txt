@@ -1,0 +1,5 @@
+CLIENTE;12345678-9;Ana Morales;Av. Vicente Perez Rosales 120;Llanquihue;ana@correo.cl;Paseo Lacustre
+GUIA;15987654-3;Camila Rojas;Calle Baquedano 450;Puerto Varas;Ingles/Espanol;6
+PROVEEDOR;76543210-K;Rodrigo Perez;Ruta 225 Km 4;Ensenada;Sabores del Lago;Catering Gastronomico
+CLIENTE;18222333-4;Luis Soto;Costanera 88;Frutillar;luis@correo.cl;Excursion Cultural
+GUIA;14111222-5;Diego Vargas;San Francisco 310;Puerto Varas;Aleman/Espanol;9
